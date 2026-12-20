@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#252d39">
+<title>ΣΚΙΕΣ ΤΗΣ ΕΛΛΑΔΑΣ — Shadows of Hellas | ΚΑΤΑΔΕΣΜΟΣ — Η πόλη των ψιθύρων</title>
+<style>
+:root{color-scheme:dark;--night:#252d39;--ink:#131923;--panel:#1b222e;--lead:#737b83;--honey:#bc9460;--stone:#d8cbb6;--clay:#784b40;--line:#bc94604c;--soft:#aab1b9;--light:#f5ead6;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#171e29;color:var(--stone);font-family:var(--sans);min-height:100vh}button,a{font:inherit}button{border:1px solid #bc946061;border-radius:4px;background:#282f3a;color:var(--stone);padding:.73rem .85rem;cursor:pointer;line-height:1.28;text-align:left;transition:background .18s,border .18s}button:hover:not(:disabled),button:focus-visible{background:#394553;border-color:#e1b77f;color:var(--light)}button:focus-visible,a:focus-visible{outline:2px solid #efc889;outline-offset:3px}button:disabled{opacity:.42;cursor:not-allowed}.primary{background:#b88f5a;color:#151c26;border-color:#d7b285;font-weight:750}.primary:hover:not(:disabled){background:#e3ba80;color:#111923}.quiet{background:transparent}.active{background:#3a4653;border-color:#c49c64;color:#fff4dc}.small{font-size:.85rem;color:var(--soft)}a{color:#e4b987}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.18}p{line-height:1.55}strong{color:#f3e4c9}[hidden]{display:none!important}.subtle{font-size:.77rem;line-height:1.45;color:#adb4bc}.eyebrow{font-size:.75rem;letter-spacing:.13em;color:#d9b685;font-weight:700}.author-credit{font-size:.81rem;line-height:1.5;color:#d8cbb6}.rule{height:1px;background:var(--line);margin:16px 0}
+#landing{min-height:100svh;display:grid;grid-template-rows:1fr auto;gap:22px;padding:clamp(24px,6vw,88px);position:relative;isolation:isolate;background:#252d39 var(--workshop) center/cover no-repeat}#landing::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#101722ed 0%,#131a26d9 35%,#181e297a 64%,#171c2925 100%),linear-gradient(0deg,#111823a8,transparent 42%)}.intro{max-width:760px;align-self:center}.intro h1{font-size:clamp(2.4rem,8vw,7.2rem);letter-spacing:.02em;color:#e5d6bd;text-shadow:0 6px 26px #000a;overflow-wrap:normal}.intro h2{color:#d2ae7b;font-size:clamp(1.75rem,4vw,3.2rem);margin:.42em 0 .65em;letter-spacing:.015em}.intro p{font-size:clamp(1rem,1.8vw,1.24rem);max-width:560px;color:#ebdfc9;line-height:1.65}.intro .rule{width:90px;background:#bc9460;height:2px;margin:20px 0}.landing-actions{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 15px}.landing-actions button{min-width:145px;text-align:center;padding:14px 20px}.landing-footer{border-top:1px solid var(--line);padding-top:12px;width:fit-content;text-shadow:0 2px 6px #10141c}
+#game{max-width:1600px;margin:auto;padding:16px clamp(12px,2.4vw,36px) 25px}.topbar{display:flex;gap:14px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:13px}.brand{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}.brand h1{font-size:clamp(1.25rem,2.7vw,2.2rem);letter-spacing:.045em;color:#e2c99e}.brand span{color:#b6b0a7;font-size:.81rem}.tools{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}.tools button{padding:.52rem .68rem;font-size:.84rem}.chapter-bar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:16px 0 13px}.chapter-bar h2{font-size:clamp(1.28rem,2.4vw,1.9rem);color:#e8d8ba;margin-top:3px}.chapter-bar .time{font-size:.82rem;color:#c5bcae;text-align:right}.gamegrid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(270px,.68fr);gap:15px;align-items:start}.left{min-width:0}.stage{position:relative;aspect-ratio:16/9;isolation:isolate;border:1px solid #bc946067;background:#252d39;overflow:hidden;box-shadow:0 14px 40px #0004}.stage>img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;z-index:-2}.stage::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#1319239e,transparent 38%);z-index:-1;pointer-events:none}.scene-title{position:absolute;top:11px;left:11px;padding:7px 12px;border:1px solid var(--line);color:#f1ddba;font-size:clamp(.75rem,1.4vw,1.05rem);font-family:var(--serif);background:#121923e8;pointer-events:none}.hotspots{position:absolute;inset:0}.hotspot{position:absolute;transform:translate(-50%,-50%);border-radius:24px;padding:7px 11px;background:#121923e5;box-shadow:0 3px 15px #0009;display:flex;align-items:center;gap:7px;min-height:34px;color:#f6e1bf;white-space:nowrap;max-width:48%;font-size:clamp(.72rem,1.25vw,.94rem);z-index:2}.hotspot:hover,.hotspot:focus-visible{transform:translate(-50%,-50%) scale(1.04);z-index:4}.hotspot .dot{width:15px;height:15px;display:grid;place-items:center;flex:none;border:1px solid #e8ba7c;border-radius:50%}.hotspot .dot:after{content:"";width:6px;height:6px;border-radius:50%;background:#e8ba7c}.hotspot.seen .dot:after{background:#94b1bb}.hotspot span:last-child{text-overflow:ellipsis;overflow:hidden}.hotspot.seen{border-color:#9ca8b38f}.nav-locations{display:flex;gap:7px;margin:9px 0 0}.nav-locations button{flex:1;min-width:0;text-align:center;padding:10px 5px;font-size:.86rem;overflow-wrap:anywhere}.nav-locations button.active{border-color:#d2ab76}.dialogue{margin-top:11px;min-height:99px;background:#202936;border:1px solid var(--line);border-left:3px solid #bc9460;padding:13px 15px}.dialogue .speaker{color:#dfb478;font-weight:700;font-size:.75rem;letter-spacing:.075em}.dialogue p{font-family:var(--serif);font-size:clamp(1.04rem,1.7vw,1.23rem);margin-top:5px;color:#e9dfcc;line-height:1.45}.dossier{border:1px solid var(--line);background:#202631;min-width:0;padding:16px}.dossier h2{font-size:1.37rem;color:#e6d5b9;margin:6px 0 8px}.dossier p{font-size:.9rem;color:#cbd0d3}.dossier .task{margin-bottom:14px}.dossier .task p{margin-bottom:10px}.dossier .primary{width:100%;margin-top:8px;text-align:center}.hint-box{border-left:2px solid #c9a171;background:#171d28;color:#ead6b5;padding:10px;margin-top:9px;font-size:.87rem;line-height:1.5}.evidence-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.count{font-size:.79rem;color:#c5bcae}.items{display:grid;gap:8px;max-height:42vh;overflow:auto;padding-right:2px}.item{display:flex;gap:10px;align-items:center;width:100%;text-align:left;background:#2c3542;padding:10px}.item .mark{width:32px;height:32px;display:grid;place-items:center;font:1.08rem var(--serif);border:1px solid #c9a17169;background:#141e2b;color:#e2bd82;flex:none}.item b{font-size:.88rem;line-height:1.25;color:#efe2ca}.item small{display:block;color:#bbc1c6;font-size:.74rem;line-height:1.25;margin-top:3px}.empty{padding:10px;border:1px dashed #737b8380;font-size:.85rem;color:#c2c8ce}.gamefooter{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line);margin-top:16px;padding-top:12px}.gamefooter .author-credit{flex:1;text-align:center}.gamefooter .small{font-size:.74rem}.gamefooter button{padding:5px 8px;font-size:.76rem}
+dialog{background:#222a36;color:var(--stone);width:min(790px,calc(100vw - 24px));max-height:calc(100dvh - 26px);border:1px solid #bc946099;border-radius:6px;padding:0;overflow:auto;box-shadow:0 24px 80px #000b}dialog::backdrop{background:#101622d5;backdrop-filter:blur(4px)}.modal-head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 20px;border-bottom:1px solid var(--line);background:#1b222e;position:sticky;top:0;z-index:5}.modal-head h2{color:#f0dfc0;font-size:1.45rem}.modal-head button{font-size:1.35rem;line-height:1.2;padding:3px 9px}.modal-body{padding:18px 20px 23px}.modal-body p{margin:7px 0 13px;color:#e0d9cb}.modal-body h3{margin:16px 0 7px;font-size:1.27rem;color:#e6c89a}.modal-body h3:first-child{margin-top:0}.choices{display:grid;gap:8px;margin-top:15px}.choices button{padding:12px 14px;line-height:1.45}.modal-body .reply{font:1.15rem/1.53 var(--serif);background:#182230;border-left:3px solid #bc9460;padding:13px 15px;margin-top:13px;color:#eddfc7}.reply strong{display:block;font:700 .77rem var(--sans);color:#dfb478;letter-spacing:.07em;margin-bottom:7px}.artifact-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:15px;align-items:start}.artifact-view{width:100%;aspect-ratio:8/9;background:#171e29 var(--tablet) left center/200% 100% no-repeat;border:1px solid var(--line);border-radius:3px;position:relative}.artifact-view.reverse{background-position:right center}.artifact-view.zoom{background-size:270% 135%;background-position:15% 50%}.artifact-view.reverse.zoom{background-position:85% 50%}.artifact-view .tag{position:absolute;bottom:8px;left:8px;padding:6px 8px;background:#131923e3;color:#e3d3b6;font-size:.76rem;border:1px solid var(--line)}.tabs{display:flex;gap:6px;flex-wrap:wrap}.tabs button{text-align:center;flex:1;padding:8px}.transcript{background:#171f2b;border:1px solid #737b8366;padding:12px 14px;line-height:1.5;margin:13px 0;color:#eadfc9}.modal-body .transcript p{margin:5px 0}.highlight{color:#e6bd83}.verdict{padding:13px 14px;background:#151e2a;border-left:3px solid #bc9460;font-size:.94rem;line-height:1.5;margin:14px 0;color:#e8d8ba}.verdict.good{border-color:#a1bbbf}.verdict.warn{border-color:#d1a17f}.clue-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0}.clue-card{display:block;padding:11px 13px;line-height:1.45;min-width:0}.clue-card b{display:block;color:#efdfc0}.clue-card span{display:block;font-size:.85rem;color:#c7cdd3;margin-top:5px}.clue-card.selected{background:#475463;border:2px solid #e0b980;padding:10px 12px}.prologue-lead{font:1.18rem/1.55 var(--serif);color:#f0dfc5}.source{padding:11px 0;border-bottom:1px solid var(--line)}.source b{display:block;color:#f0dfc0}.source a{display:inline-block;margin-top:5px;font-size:.85rem;overflow-wrap:anywhere}.history-split{display:grid;grid-template-columns:1fr 1fr;gap:12px}.history-split article{background:#182130;border:1px solid var(--line);padding:13px}.history-split h3{margin:0 0 7px;font-size:1.18rem}.history-split p{font-size:.92rem;margin:0}.progress{display:flex;gap:6px;align-items:center;margin:0 0 14px}.progress span{height:5px;flex:1;background:#424c58}.progress .done{background:#a6bbc3}.progress .current{background:#c59b63}.progress-label{font-size:.79rem;color:#c1c6cb;margin-bottom:7px}.journal-list{display:grid;gap:8px;margin:10px 0}.journal-list article{background:#192230;padding:11px 12px;border:1px solid var(--line)}.journal-list h3{margin:0 0 5px;font-size:1.12rem}.journal-list p{margin:0;font-size:.91rem}.glossary dl{display:grid;grid-template-columns:minmax(100px,1fr) 2fr;gap:10px;margin:10px 0}.glossary dt{color:#debd8b;font-weight:700}.glossary dd{margin:0;font-size:.92rem;line-height:1.45}.chapter-end{text-align:center;padding:4px 0 8px}.chapter-end h2{font-size:clamp(1.7rem,4vw,2.65rem);color:#ebc58b;margin:10px 0}.chapter-end img{width:100%;max-height:235px;object-fit:cover;border:1px solid var(--line);margin:9px 0}.chapter-end .choices{max-width:430px;margin:19px auto 0}.chapter-end .choices button{text-align:center}.chapter-list{display:grid;gap:7px;margin:14px 0}.chapter-list div{display:flex;gap:12px;justify-content:space-between;border-bottom:1px solid var(--line);padding:9px 0;font-size:.92rem}.chapter-list .current{color:#f1d29e}.chapter-list .locked{color:#a7afb8}.statusline{font-size:.83rem;color:#bec8ce;margin-top:7px}.hidden-label{position:absolute;clip:rect(0,0,0,0);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+@media(max-width:970px){.brand span{display:none}.gamegrid{grid-template-columns:1fr}.dossier{display:grid;grid-template-columns:1fr 1.2fr;gap:15px}.dossier .rule{display:none}.items{max-height:230px}.gamefooter{flex-wrap:wrap}.gamefooter .author-credit{order:3;flex:0 0 100%;text-align:left}}@media(max-width:560px){#game{padding:9px 9px 18px}.topbar{align-items:flex-start}.tools{gap:4px}.tools button{font-size:.72rem;padding:6px}.brand h1{font-size:1.2rem}.chapter-bar{gap:8px}.chapter-bar h2{font-size:1.19rem}.chapter-bar .time{font-size:.72rem}.dossier{display:block;padding:13px}.dossier .rule{display:block}.items{grid-template-columns:repeat(2,minmax(0,1fr));max-height:none}.item{padding:8px;gap:6px}.item .mark{width:25px;height:25px}.item b{font-size:.77rem}.item small{font-size:.69rem}.nav-locations button{font-size:.74rem}.hotspot{font-size:.69rem;gap:4px;padding:5px 6px;min-height:28px}.hotspot .dot{width:12px;height:12px}.scene-title{top:6px;left:6px;padding:5px 7px}.artifact-grid,.history-split{grid-template-columns:1fr}.artifact-view{max-width:310px;margin:auto}.modal-body{padding:13px 14px 18px}.modal-head{padding:12px 14px}.modal-head h2{font-size:1.18rem}.clue-grid{grid-template-columns:1fr}.intro h1{font-size:clamp(1.75rem,8.4vw,3.6rem)}.intro h2{font-size:1.65rem}.landing-actions button{min-width:115px;padding:12px}.glossary dl{grid-template-columns:1fr;gap:5px}.glossary dd{margin-bottom:8px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+.chapter-side{display:grid;justify-items:end;gap:7px}.chapter-dots{display:flex;gap:5px}.chapter-dots span{height:5px;width:25px;border-radius:4px;background:#737b8359}.chapter-dots .done{background:#a6bbc3}.chapter-dots .current{background:#bc9460}.evidence-group{margin:18px 0}.evidence-group>h3{border-bottom:1px solid var(--line);padding-bottom:7px}.order-list{display:grid;gap:8px;margin:12px 0 16px}.order-row{display:grid;grid-template-columns:30px minmax(0,1fr) auto auto;gap:6px;align-items:center;padding:9px;background:#182230;border:1px solid var(--line);border-radius:4px}.order-row .position{color:#e4b987;font-weight:650;font-size:.95rem;text-align:center}.order-row .event{font-size:.94rem;line-height:1.45;color:#e8dfce}.order-row button{padding:9px;font-size:1.02rem;min-width:37px;text-align:center}.compare-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}.compare-grid figure{margin:0;border:1px solid var(--line);background:#182230;padding:9px}.compare-grid .artifact-view{width:100%;max-width:none;aspect-ratio:8/9}.compare-grid figcaption{font-size:.84rem;margin-top:8px;color:#d9cfba;line-height:1.5}.artifact-view.second{background-image:var(--second)}.artifact-view.third-tablet,.artifact-view.last-tablet{background-image:var(--extratablets);background-size:200% 200%;aspect-ratio:16/9;background-position:left top}.artifact-view.third-tablet.reverse{background-position:right top}.artifact-view.last-tablet{background-position:left bottom}.decision-block{margin:15px 0;padding:13px;border:1px solid var(--line);background:#182230}.decision-block h3{margin:0 0 7px;font-size:1.14rem}.decision-block p{margin:5px 0 9px}.decision-buttons{display:grid;grid-template-columns:1fr 1fr;gap:7px}.decision-buttons button{font-size:.87rem;line-height:1.43;padding:10px}.decision-buttons .selected{background:#475463;border-color:#deb880}.final-decision{display:grid;gap:9px;margin-top:16px}.final-decision button{padding:14px;line-height:1.42}.chapter-end .choices button{text-align:center}.ending-summary{text-align:left;background:#182230;border:1px solid var(--line);padding:13px 15px;margin-top:16px}.ending-summary h3{margin:0 0 7px}.ending-summary p{margin:5px 0}.chapter-end .eyebrow{letter-spacing:.09em}.scene-reveal{animation:appear .24s ease-out}@keyframes appear{from{opacity:.68}to{opacity:1}}@media(prefers-reduced-motion:reduce){.scene-reveal{animation:none}}@media(max-width:560px){.chapter-dots span{width:15px}.chapter-side{min-width:80px}.compare-grid{gap:7px}.compare-grid figure{padding:5px}.order-row{grid-template-columns:22px minmax(0,1fr) auto auto;padding:7px;gap:4px}.order-row .event{font-size:.86rem}.order-row button{padding:6px;min-width:30px}.decision-buttons{grid-template-columns:1fr}}
+</style>
+<style>
+/* Responsive screen adaptation shared by the two games. */
+:root{--screen-pad:clamp(10px,1.45vw,26px);--layout-gap:clamp(10px,1vw,20px)}
+html{font-size:16px;scroll-padding-top:12px}
+body{min-width:0;min-height:100vh}
+#landing{width:100%;min-height:100vh;min-height:100svh;padding-block:max(24px,env(safe-area-inset-top)) max(24px,env(safe-area-inset-bottom));padding-inline:max(clamp(18px,5.5vw,88px),env(safe-area-inset-left)) max(clamp(18px,5.5vw,88px),env(safe-area-inset-right));}
+#landing .intro{min-width:0;max-width:100%}
+#landing .intro h1{max-width:100%;overflow-wrap:normal}
+#game{width:100%;max-width:none;min-height:100vh;min-height:100dvh;padding-top:max(var(--screen-pad),env(safe-area-inset-top));padding-right:max(var(--screen-pad),env(safe-area-inset-right));padding-bottom:max(var(--screen-pad),env(safe-area-inset-bottom));padding-left:max(var(--screen-pad),env(safe-area-inset-left))}
+.topbar,.chapterline,.chapter-bar,.gamegrid,.left,.right,.dossier,.nav-locations,.scene-nav,.items,.modal-body{min-width:0}
+.topbar{flex-wrap:wrap;gap:8px;align-items:center}
+.brand{min-width:0;flex:0 1 auto}
+.tools{flex:1 1 auto;min-width:0;gap:6px;justify-content:flex-end;align-items:center}
+.tools button,.intro .actions button,.landing-actions button{min-height:44px}
+.tools button{font-size:clamp(.83rem,1vw,.94rem);white-space:normal;text-align:center;padding:.53rem .65rem}
+.chapterline,.chapter-bar{gap:9px}
+.chapterline h2,.chapter-bar h2{min-width:0;overflow-wrap:anywhere;line-height:1.24}
+.chapterline h2{flex:1 1 auto}
+.chapterline small,.chapter-bar .time{min-width:0;white-space:normal;overflow-wrap:anywhere}
+.gamegrid{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--layout-gap);align-items:start}
+.left{min-width:0}
+.stage{width:100%;height:auto;max-height:none;min-height:0;aspect-ratio:16/9;position:relative;overflow:hidden}
+.stage>img,.stage-photo{width:100%;height:100%;object-fit:cover;object-position:center}
+.hotspots{position:absolute;inset:0}
+.hotspot{min-height:40px;padding:8px 11px;max-width:none;line-height:1.15;font-size:clamp(.79rem,1.05vw,.98rem)}
+.hotspot>span:last-child:not(.spot-index){overflow:hidden;text-overflow:ellipsis}
+.hotspot .spot-index{display:none}
+.stage.minimal .hotspot{min-width:44px;min-height:44px;padding:8px}
+.scene-nav,.nav-locations{display:flex;flex-wrap:wrap;gap:6px}
+.scene-nav button,.nav-locations button{min-height:44px;min-width:0;flex:1 1 28%;font-size:clamp(.84rem,1.04vw,.98rem);white-space:normal;overflow-wrap:anywhere;padding:9px 7px;text-align:center}
+.dialoguebar,.dialogue{min-height:0;padding:12px 14px}
+.dialoguebar p,.dialogue p{font-size:clamp(1.04rem,1.38vw,1.26rem);overflow-wrap:anywhere;line-height:1.45}
+.right,.dossier{min-width:0;max-width:100%;padding:clamp(12px,1.1vw,20px)}
+.right p,.dossier p{font-size:clamp(.90rem,1vw,1rem);line-height:1.48}
+.right .next h2,.right .inv-title h2,.dossier h2{font-size:clamp(1.25rem,1.7vw,1.45rem);overflow-wrap:anywhere}
+.right button,.dossier button,.item,.modal-body button,.modal-head button,.footer button,.gamefooter button{min-height:44px}
+.item{min-width:0;gap:8px;align-items:center}
+.item>span:last-child{min-width:0;overflow-wrap:anywhere}
+.items{max-height:none;overflow:visible;scrollbar-color:var(--gold,var(--honey)) transparent}
+.right .items{overflow:visible;max-height:none}
+.footer,.gamefooter{flex-wrap:wrap;gap:9px;margin-top:12px}
+.footer .author-credit,.gamefooter .author-credit{min-width:0;line-height:1.5;overflow-wrap:anywhere}
+dialog{width:min(52rem,calc(100vw - 24px));max-width:calc(100vw - 24px);max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);margin:auto;box-sizing:border-box;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain}
+.modal-head{gap:8px;align-items:center}
+.modal-head h2{min-width:0;font-size:clamp(1.2rem,2vw,1.65rem);overflow-wrap:anywhere}
+.modal-head button{flex:none;min-width:44px;text-align:center}
+.modal-body{overflow-wrap:anywhere;padding:clamp(12px,2vw,24px)}
+.modal-body p,.choices button,.modal-body .reply{font-size:clamp(1rem,1.2vw,1.12rem);line-height:1.5}
+.modal-body button{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.modal-body .choices{gap:8px}
+.artifact-grid,.artifact,.record-grid,.pick-grid,.clue-grid,.decision-buttons,.compare-grid,.order-row,.fragment-board,.fragment-pile,.slot-grid{min-width:0}
+.artifact-grid>*,.artifact>*,.record-grid>*,.pick-grid>*,.clue-grid>*,.decision-buttons>*,.compare-grid>*,.order-row>*,.fragment-board>*,.fragment-pile>*,.slot-grid>*{min-width:0;max-width:100%}
+.modal-body img{max-width:100%;height:auto}
+.modal-body .artifact-view{max-width:100%}
+.modal-body a{overflow-wrap:anywhere}
+.scene-points{margin-top:7px;border:1px solid var(--line);border-radius:4px;background:transparent}
+.scene-points summary{cursor:pointer;min-height:37px;padding:8px 10px;font-size:.84rem;line-height:1.45;color:var(--stone)}
+.scene-points>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:0 8px 8px}
+.scene-point{min-width:0;min-height:44px;padding:8px;display:flex;gap:7px;align-items:center;font-size:.86rem;line-height:1.3}
+.scene-point>span:last-child{min-width:0;overflow-wrap:anywhere}
+.scene-point .number{display:grid;place-items:center;min-width:1.6rem;height:1.6rem;border:1px solid var(--line);border-radius:50%;font-weight:700;flex:none;color:var(--stone)}
+.scene-point.seen .number{opacity:.7}
+.mobile-goal,.scene-jump{display:none}
+.fullscreen-status{font-size:.83rem;line-height:1.5;color:var(--stone);margin:7px 0}
+#full-start,#full-screen{text-align:center}
+@media(min-width:900px){
+ html{font-size:clamp(16px,min(1.05vw,2.2vh),26px)}
+ #game{--side-width:clamp(250px,26vw,30rem);max-width:none}
+ .gamegrid{grid-template-columns:minmax(0,1fr) var(--side-width)}
+ .right,.dossier{display:block}
+ .right .rule,.dossier .rule{display:block}
+ .right .items,.dossier .items{display:grid;grid-template-columns:1fr;max-height:clamp(135px,36vh,28rem);overflow:auto}
+ .right .footnote{margin-top:10px}
+ .footer .author-credit,.gamefooter .author-credit{order:0;flex:1 1 36%;text-align:center}
+ .scene-points>div{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .right .next h2,.right .inv-title h2,.dossier h2{font-size:clamp(1.24rem,1.5vw,1.5rem)}
+}
+@media(min-width:1450px) and (min-height:770px){
+ .hotspot,.stage.minimal .hotspot{min-height:48px;min-width:48px}
+ .tools button,.right button,.dossier button,.scene-nav button,.nav-locations button,.modal-body button,.modal-head button,.item,.scene-point{min-height:48px}
+ dialog{width:min(52rem,calc(100vw - 40px));max-height:calc(100dvh - 40px)}
+}
+@media(max-width:899px){
+ #game{max-width:none}
+ .topbar{align-items:flex-start}
+ .brand{flex:1 1 auto}
+ .brand h1{font-size:clamp(1.18rem,4vw,1.8rem)}
+ .brand>span{display:none}
+ .tools{flex:1 1 auto;justify-content:flex-start}
+ .tools button{min-height:44px;padding:8px 10px;font-size:.85rem}
+ .right,.dossier{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:start}
+ .right .rule,.dossier .rule{display:none}
+ .right .items,.dossier .items{grid-template-columns:minmax(0,1fr);max-height:none;overflow:visible}
+ .right .footnote{grid-column:1/-1}
+ .mobile-goal{display:block;width:100%;text-align:left;margin:0 0 9px;min-height:44px;font-size:.94rem}
+ .scene-jump{display:block;grid-column:1/-1;width:100%;margin:7px 0 0;text-align:center;font-size:.88rem}
+ .hotspot,.stage.minimal .hotspot{max-width:none;width:40px;height:40px;min-height:40px;min-width:40px;padding:0;border-radius:50%;display:grid;place-items:center;gap:0;transform:translate(-50%,-50%);border-width:1px}
+ .hotspot .dot,.hotspot .spotlabel,.hotspot>span:not(.spot-index),.stage.minimal .hotspot .spotlabel,.stage.minimal .hotspot:hover .spotlabel,.stage.minimal .hotspot:focus-visible .spotlabel{display:none!important}
+ .hotspot .spot-index{display:grid;place-items:center;font-size:.97rem;font-weight:750;line-height:1;color:#f6e1bf}
+ .hotspot.seen{opacity:.86;border-style:dashed}
+ .hotspot:focus-visible,.hotspot:hover{transform:translate(-50%,-50%) scale(1.06)}
+ #hot-toggle{display:none}
+ .scene-points summary{min-height:44px}
+ .footer .author-credit,.gamefooter .author-credit{order:3;flex:0 0 100%;text-align:left}
+}
+@media(max-width:620px){
+ #game{--screen-pad:9px}
+ .topbar{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+ .tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:5px}
+ .tools button{width:100%;padding:7px 5px;text-align:center;font-size:.80rem;line-height:1.26}
+ .chapterline h2,.chapter-bar h2{font-size:1.18rem}
+ .chapterline small,.chapter-bar .time{font-size:.72rem;text-align:right}
+ .stage .location,.stage .scene-title{font-size:.79rem;max-width:80%;white-space:normal}
+ .scene-nav button,.nav-locations button{flex:1 1 44%;font-size:.83rem;min-height:44px;padding:8px 5px}
+ .right,.dossier{display:block;padding:12px}
+ .right .rule,.dossier .rule{display:block}
+ .right .items,.dossier .items{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ .item{padding:7px;gap:5px}
+ .item .itemmark,.item .mark{width:26px;height:26px}
+ .item .itemtitle,.item b{font-size:.82rem}
+ .item .itemsub,.item small{font-size:.73rem}
+ .dialoguebar,.dialogue{padding:10px 12px}
+ .dialoguebar p,.dialogue p{font-size:1.05rem}
+ .modal-body .record-grid,.modal-body .clue-grid,.modal-body .pick-grid,.modal-body .decision-buttons,.modal-body .artifact-grid,.modal-body .artifact,.modal-body .history-split{grid-template-columns:minmax(0,1fr)}
+ .modal-body .artifact-view{margin-inline:auto}
+ .modal-body .record-row{flex-wrap:wrap}
+ .modal-body .record-row strong{white-space:normal}
+ .modal-body .order-row{gap:4px}
+ .modal-body .order-row button{min-width:40px;padding:7px}
+ .modal-body .fragment-board,.modal-body .fragment-pile{gap:5px}
+ .modal-body .piece,.modal-body .fragment-slot{font-size:.8rem;overflow-wrap:anywhere}
+ dialog{width:calc(100vw - 12px);max-width:calc(100vw - 12px);max-height:calc(100vh - 12px);max-height:calc(100dvh - max(12px,calc(env(safe-area-inset-top,0px) + env(safe-area-inset-bottom,0px))))}
+ .modal-head{padding:10px 12px}
+ .modal-body{padding:12px}
+ #landing{gap:18px}
+ #landing .intro h2{font-size:clamp(1.55rem,6vw,2.1rem);margin-block:12px 18px}
+ #landing .intro .actions,#landing .landing-actions{gap:7px;flex-wrap:wrap}
+ #landing .intro .actions button,#landing .landing-actions button{min-width:0;flex:1 1 42%;padding:12px 8px}
+}
+@media(min-width:700px) and (max-width:899px) and (orientation:landscape){
+ .gamegrid{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+ .right,.dossier{display:block}
+ .right .rule,.dossier .rule{display:block}
+ .mobile-goal,.scene-jump{display:none}
+ .right .items,.dossier .items{max-height:42vh;overflow:auto}
+}
+@media(max-width:380px){
+ .scene-points>div{grid-template-columns:1fr}
+ .right .items,.dossier .items{grid-template-columns:1fr}
+ .hotspot,.stage.minimal .hotspot{width:36px;height:36px;min-width:36px;min-height:36px}
+ .chapterline,.chapter-bar{flex-wrap:wrap}
+}
+@media(pointer:coarse){
+ summary,button{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+ .scene-point,.scene-nav button,.nav-locations button,.modal-body button,.tools button{min-height:44px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+</style>
+<style>
+/* Fit the complete desktop/whiteboard layout to the viewport where there is
+   enough height. The stage takes the remaining height; the 16:9 image and
+   percentage-based hotspots share the same bounding rectangle. */
+.stage-shell{min-width:0;min-height:0;width:100%}
+.hotspot .spotlabel{max-width:clamp(67px,12vw,11rem);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#stage:focus-visible,#research-panel:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@container(max-width:600px){
+ .hotspot,.stage.minimal .hotspot{width:40px;height:40px;min-height:40px;min-width:40px;max-width:none;padding:0;border-radius:50%;display:grid;place-items:center;gap:0;transform:translate(-50%,-50%)}
+ .hotspot .dot,.hotspot .spotlabel,.hotspot>span:not(.spot-index),.stage.minimal .hotspot .spotlabel,.stage.minimal .hotspot:hover .spotlabel,.stage.minimal .hotspot:focus-visible .spotlabel{display:none!important}
+ .hotspot .spot-index{display:grid;place-items:center;font-size:.97rem;font-weight:750;line-height:1;color:#f6e1bf}
+ .hotspot.seen{opacity:.86;border-style:dashed}
+}
+@media(min-width:900px) and (max-height:619px){
+ #game{max-width:none}
+ .gamegrid{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+ .stage{container-type:inline-size}
+ .right,.dossier{overflow:visible;max-height:none}
+}
+</style>
+
+<style>
+/* Shared series identity. Preserve each game's own palette. */
+.series-title{font-size:clamp(.76rem,1.15vw,.96rem);line-height:1.45;letter-spacing:.045em;font-weight:650;color:var(--gold,var(--honey));margin-bottom:13px;overflow-wrap:anywhere}
+.brand-stack{display:grid;min-width:0;gap:3px}
+.series-title-in-game{font-size:clamp(.68rem,.85vw,.83rem);line-height:1.35;letter-spacing:.015em;color:var(--stone);overflow-wrap:anywhere}
+</style>
+<style>
+__GUIDE_CSS__
+</style>
+</head>
+<body>
+<section id="landing">
+  <div class="intro">
+    <div class="series-title">ΣΚΙΕΣ ΤΗΣ ΕΛΛΑΔΑΣ — Shadows of Hellas</div>
+    <div class="eyebrow">ΑΘΗΝΑ · ΠΕΡ. 350 Π.Χ.</div>
+    <div class="rule"></div>
+    <h1>ΚΑΤΑΔΕΣΜΟΣ</h1>
+    <h2>Η πόλη των ψιθύρων</h2>
+    <p>Ξημερώνει. Ένα κομμάτι από μόλυβδο (γκρι μέταλλο) βρίσκεται στην είσοδο του εργαστηρίου. Πάνω του κάποιος έχει χαράξει τρία ονόματα.</p>
+    <div class="landing-actions">
+      <button id="start-direct" class="primary">Έναρξη παιχνιδιού</button><button id="new" class="quiet">Έναρξη με πρόλογο</button><button id="reset-start" class="quiet">Αρχικοποίηση</button>
+      <button id="guide-open" class="quiet">Πώς παίζεται</button><button id="resume" hidden>Συνέχεια</button>
+      <button id="historical">Τα ευρήματα</button><button id="full-start" class="quiet" aria-pressed="false" hidden>Πλήρης οθόνη</button>
+    </div>
+    <p id="reset-status" role="status" hidden></p><p id="full-start-status" class="fullscreen-status" role="status" hidden></p><div class="small">Πέντε κεφάλαια · Ιστορικό μυστήριο</div>
+  </div>
+  <footer class="landing-footer author-credit">Παναγιώτης Δόμβρος, Εκπαιδευτικός – Θεατρολόγος, Επιμορφωτής ΤΠΕ, Διευθυντής 1ου Γυμνασίου Πυλαίας</footer>
+</section>
+<main id="game" hidden>
+  <header class="topbar"><div class="brand-stack"><div class="series-title-in-game">ΣΚΙΕΣ ΤΗΣ ΕΛΛΑΔΑΣ — Shadows of Hellas</div><div class="brand"><h1>ΚΑΤΑΔΕΣΜΟΣ</h1><span>Η πόλη των ψιθύρων</span></div></div><div class="tools"><button id="guide-help" class="quiet">Βοήθεια</button><button id="journal">Ημερολόγιο</button><button id="menu">Μενού</button><button id="reset-game" class="quiet">Αρχικοποίηση</button><button id="full-screen" class="quiet" aria-pressed="false" hidden>Πλήρης οθόνη</button></div></header><p id="full-game-status" class="fullscreen-status" role="status" hidden></p>
+  <div class="chapter-and-next"><div class="chapter-bar"><div><div class="eyebrow" id="chapter-number">ΚΕΦΑΛΑΙΟ Ι</div><h2 id="chapter-title">Η μολύβδινη πινακίδα</h2></div><div class="chapter-side"><div id="chapter-dots" class="chapter-dots" aria-label="Πρόοδος κεφαλαίων"></div><span class="time" id="time">Αθήνα · Ξημέρωμα</span></div></div></div>
+  <button id="goal-jump" class="mobile-goal quiet">Η έρευνα</button><div class="gamegrid">
+    <div class="left">
+      <div class="stage-shell"><section class="stage" id="stage" tabindex="-1" aria-label="Σκηνή εξερεύνησης"><img id="scene" alt=""><span class="scene-title" id="scene-name"></span><div class="hotspots" id="hotspots"></div></section></div>
+      
+      
+    </div>
+    <section id="control-dock" class="control-dock" aria-label="Χειρισμοί εξερεύνησης">
+      <section class="scene-points" id="scene-points" aria-labelledby="points-heading">
+        <h3 id="points-heading">Σημεία εξερεύνησης</h3>
+        <div id="spot-list"></div>
+      </section>
+      <div class="dock-actions">
+        <h3 id="locations-heading">Μετακίνηση</h3>
+        <nav class="nav-locations" id="locations" aria-label="Μετακίνηση"></nav>
+        
+      </div>
+    </section>
+    <div class="next-action" role="group" aria-label="Συνέχεια της έρευνας"><span id="next-progress" role="status" aria-live="polite"></span><button id="next-step" class="primary" type="button">Συνέχεια έρευνας</button></div>
+    <aside class="dossier" id="research-panel" tabindex="-1" aria-label="Η έρευνα">
+      <section class="dialogue" aria-live="polite"><div class="speaker" id="speaker">ΑΛΕΞΙΟΣ</div><p id="narration"></p></section>
+      <section class="task"><div class="eyebrow">Η ΕΡΕΥΝΑ</div><h2 id="goal"></h2><p id="goal-detail"></p><button class="quiet" id="hint" aria-expanded="false">Υπόδειξη</button><div class="hint-box" id="hint-box" hidden></div><button id="board" class="primary" hidden>Άνοιγμα πίνακα έρευνας</button></section>
+      <div class="rule"></div>
+      <section><div class="evidence-head"><h2>Στοιχεία</h2><span class="count" id="count"></span></div><div id="items" class="items"></div><button id="all-evidence" class="quiet" style="margin-top:11px;width:100%;text-align:center">Όλα τα στοιχεία στο ημερολόγιο</button></section><button id="scene-jump" class="scene-jump quiet">Επιστροφή στη σκηνή</button>
+    </aside>
+  </div>
+  <footer class="gamefooter"><span class="small" id="save-status">Η πρόοδος αποθηκεύεται στη συσκευή.</span><span class="author-credit">Παναγιώτης Δόμβρος, Εκπαιδευτικός – Θεατρολόγος, Επιμορφωτής ΤΠΕ, Διευθυντής 1ου Γυμνασίου Πυλαίας</span><button id="controls" class="quiet">Οδηγίες</button></footer>
+</main>
+<dialog id="modal" aria-labelledby="modal-title"><header class="modal-head"><h2 id="modal-title" tabindex="-1"></h2><button id="guide-in-modal" class="quiet">Βοήθεια</button><button id="close" aria-label="Κλείσιμο">×</button></header><div class="modal-body" id="modal-body"></div></dialog>
+<dialog id="session-dialog" aria-labelledby="session-title"><div class="modal-head"><h2 id="session-title" tabindex="-1"></h2></div><div class="modal-body"><p id="session-message"></p><div class="session-actions"><button id="session-cancel" class="quiet" autofocus>Ακύρωση</button><button id="session-confirm" class="primary">Επιβεβαίωση</button></div></div></dialog>
+<dialog id="guide-modal" aria-labelledby="guide-title"><div class="modal-head guide-head"><h2 id="guide-title" tabindex="-1">Πώς παίζεται</h2><button id="guide-close" class="close" aria-label="Κλείσιμο οδηγιών">×</button></div><div class="modal-body guide-body"><p id="guide-mission" class="guide-mission"></p><div class="guide-grid"><article><h3>1. Εξερεύνησε</h3><p>Πάτησε στα σημεία πάνω στην εικόνα ή στα αντίστοιχα αριθμημένα κουμπιά της λίστας «Σημεία εξερεύνησης». Μίλησε στα πρόσωπα και διάβασε προσεκτικά όσα λένε.</p></article><article><h3>2. Βρες τον επόμενο στόχο</h3><p id="guide-progress"></p></article><article><h3>3. Κράτησε τα στοιχεία σου</h3><p id="guide-notes"></p></article><article><h3>4. Λύσε τον γρίφο</h3><p>Διάβασε τι ζητά. Δοκίμασε, έλεγξε και άλλαξε τις επιλογές σου αν χρειάζεται. Δεν χάνεις το παιχνίδι από μία λάθος απάντηση.</p></article></div><section class="guide-practice"><h3>Δοκίμασε εδώ τον χειρισμό</h3><p>Αυτό είναι ένα παράδειγμα και δεν αποτελεί στοιχείο της ιστορίας.</p><div class="guide-sample-area"><button id="guide-sample" class="guide-sample" aria-pressed="false"><span class="guide-number">1</span> Εξέτασε το δοκιμαστικό αντικείμενο</button><div id="guide-sample-result" class="guide-result" aria-live="polite" hidden><p>Βρήκες ένα δοκιμαστικό αγγείο. Έχει δύο λαβές.</p><button id="guide-sample-save" class="quiet">Κατάγραψε το παράδειγμα</button></div><p id="guide-sample-saved" class="guide-saved" role="status" hidden>✓ Έτσι καταγράφεται ένα στοιχείο! Η δοκιμή δεν αλλάζει το ημερολόγιο ή την πρόοδό σου.</p></div></section><details class="guide-types" id="guide-types"><summary>Πώς λύνονται οι διαφορετικοί γρίφοι;</summary><ul id="guide-puzzles"></ul></details><p class="guide-foot">Αν κολλήσεις, πάτησε «Υπόδειξη» στην ενότητα «Η έρευνα». Θα δεις βοήθεια σταδιακά, όχι τη λύση. Το «Βοήθεια» ανοίγει ξανά αυτές τις οδηγίες. Παίζεις με αφή ή ποντίκι. Στον υπολογιστή, Tab για μετακίνηση, Enter για επιλογή, Esc για κλείσιμο παραθύρου.</p></div><div class="guide-actions"><button id="guide-primary" class="primary">Επιστροφή</button></div></dialog>
+<script>__SCRIPT__</script>
+</body>
+</html>
